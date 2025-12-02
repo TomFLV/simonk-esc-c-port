@@ -80,18 +80,23 @@ Includes:
 
 Framework complete - ready for implementation."
 
+# Add remote and push
+Write-Host ""
+Write-Host "Adding GitHub remote..." -ForegroundColor Yellow
+git remote add origin https://github.com/TomFLV/simonk-esc-c-port.git
+
+Write-Host "Renaming branch to main..." -ForegroundColor Yellow
+git branch -M main
+
+Write-Host "Pushing to GitHub..." -ForegroundColor Yellow
+git push -u origin main
+
 Write-Host ""
 Write-Host "========================================" -ForegroundColor Green
-Write-Host "Git repository initialized!" -ForegroundColor Green
+Write-Host "Successfully uploaded to GitHub!" -ForegroundColor Green
 Write-Host "========================================" -ForegroundColor Green
 Write-Host ""
-Write-Host "Next steps:" -ForegroundColor Yellow
-Write-Host "1. Create a new repository on GitHub named 'simonk-esc-c-port'"
-Write-Host "2. Run these commands:" -ForegroundColor Cyan
-Write-Host ""
-Write-Host "   git remote add origin https://github.com/TomFLV/simonk-esc-c-port.git" -ForegroundColor White
-Write-Host "   git branch -M main" -ForegroundColor White
-Write-Host "   git push -u origin main" -ForegroundColor White
+Write-Host "Repository: https://github.com/TomFLV/simonk-esc-c-port" -ForegroundColor Cyan
 Write-Host ""
 Write-Host "Press any key to exit..." -ForegroundColor Gray
 $null = $Host.UI.RawUI.ReadKey("NoEcho,IncludeKeyDown")

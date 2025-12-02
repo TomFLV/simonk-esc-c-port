@@ -1,0 +1,32 @@
+﻿# Build outputs
+build/
+*.hex
+*.eep
+*.elf
+*.o
+*.d
+*.lst
+*.lss
+*.map
+*.sym
+*.a
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.kate-swp
+
+# Debug files
+*.gdb
+
+# Backup files
+*~
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
